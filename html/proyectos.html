@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Mi Portafolio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body class="d-flex flex-column min-vh-100">
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-dark bg-dark fixed-top">
+    <div class="container">
+        <span class="navbar-brand">Menu</span>
+        <div class="navbar-nav flex-row gap-4">
+            <a class="nav-link" href="../index.html">Inicio</a>
+            <a class="nav-link active" href="proyectos.html">Proyectos</a>
+            <a class="nav-link" href="contacto.html">Contacto</a>
+        </div>
+    </div>
+</nav>
+
+<!-- ESPACIADOR -->
+<div class="mt-5 pt-4"></div>
+
+<main class="container flex-fill">
+
+    <h2 class="text-center mb-4">Mis Proyectos</h2>
+
+    <!-- ================= CARRUSEL ================= -->
+    <div id="carruselProyectos" class="carousel slide"
+         data-bs-ride="carousel"
+         data-bs-interval="3500">
+
+        <!-- INDICADORES -->
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#carruselProyectos" data-bs-slide-to="0" class="active"></button>
+            <button type="button" data-bs-target="#carruselProyectos" data-bs-slide-to="1"></button>
+            <button type="button" data-bs-target="#carruselProyectos" data-bs-slide-to="2"></button>
+        </div>
+
+        <div class="carousel-inner">
+
+            <!-- PROYECTO 1 -->
+            <div class="carousel-item active text-center">
+                <img src="../imagenes/proyecto1.jpg" class="d-block mx-auto" style="max-height:430px;">
+                <h3 class="mt-3">Videojuego 2D</h3>
+                <p>Videojuego de pelea 2D inspirado en mitologías mexicanas.</p>
+                <button class="btn btn-primary mb-4" data-bs-toggle="modal" data-bs-target="#modalJuego">
+                    Ver más
+                </button>
+            </div>
+
+            <!-- PROYECTO 2 -->
+            <div class="carousel-item text-center">
+                <img src="../imagenes/proyecto2.jpg" class="d-block mx-auto" style="max-height:430px;">
+                <h3 class="mt-3">Página Web Personal</h3>
+                <p>Sitio web responsive usando HTML y CSS.</p>
+                <button class="btn btn-primary mb-4" data-bs-toggle="modal" data-bs-target="#modalWeb">
+                    Ver más
+                </button>
+            </div>
+
+            <!-- PROYECTO 3 -->
+            <div class="carousel-item text-center">
+                <img src="../imagenes/proyecto 3.png" class="d-block mx-auto" style="max-height:430px;">
+                <h3 class="mt-3">Sistema de Eventos</h3>
+                <p>Plataforma web para gestionar eventos académicos.</p>
+                <button class="btn btn-primary mb-4" data-bs-toggle="modal" data-bs-target="#modalEventos">
+                    Ver más
+                </button>
+            </div>
+
+        </div>
+
+        <!-- FLECHA IZQUIERDA -->
+        <button class="carousel-control-prev" type="button" 
+                data-bs-target="#carruselProyectos" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon bg-dark rounded-circle p-3"></span>
+        </button>
+
+        <!-- FLECHA DERECHA -->
+        <button class="carousel-control-next" type="button" 
+                data-bs-target="#carruselProyectos" data-bs-slide="next">
+            <span class="carousel-control-next-icon bg-dark rounded-circle p-3"></span>
+        </button>
+
+    </div>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="bg-dark text-white text-center py-3 mt-auto">
+    <p class="mb-1">© 2026 | Proyecto Final</p>
+    <p class="mb-0">pixelsombriostudio@gmail.com</p>
+</footer>
+
+
+<!-- ================= MODALES ================= -->
+
+<!-- MODAL JUEGO -->
+<div class="modal fade" id="modalJuego" tabindex="-1">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content p-4">
+      <h4>Leyendas en Combate: México Ancestral</h4>
+      <p>
+        Videojuego de lucha 2D (1 vs 1) desarrollado en Unity, inspirado en la mitología y leyendas mexicanas.
+      </p>
+
+      <h6>Funciones / Características</h6>
+      <ul>
+        <li>Combate 2D con vista lateral</li>
+        <li>Personajes basados en deidades y leyendas mexicanas</li>
+        <li>Sistema de vida y barra de poder</li>
+        <li>Ataques especiales únicos</li>
+      </ul>
+
+      <p><strong>Tecnologías:</strong> Unity, C#</p>
+      <p><strong>Plataformas:</strong> Android, iOS, Windows, Mac</p>
+    </div>
+  </div>
+</div>
+
+<!-- MODAL WEB PERSONAL -->
+<div class="modal fade" id="modalWeb" tabindex="-1">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content p-4">
+      <h4>Página Web Personal</h4>
+
+      <p>
+        Página web personal desarrollada con enfoque mobile-first,
+        aplicando diseño responsivo y buenas prácticas de maquetación.
+      </p>
+
+      <h6>Funciones / Características</h6>
+      <ul>
+        <li>Diseño responsive (móvil, tablet y escritorio)</li>
+        <li>Menú de navegación adaptable</li>
+        <li>Uso de media queries y tipografía fluida</li>
+        <li>Estructura semántica en HTML</li>
+      </ul>
+
+      <p><strong>Tecnologías:</strong> HTML, CSS</p>
+      <p><strong>Plataformas:</strong> Navegadores web modernos</p>
+    </div>
+  </div>
+</div>
+
+<!-- MODAL EVENTOS -->
+<div class="modal fade" id="modalEventos" tabindex="-1">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content p-4">
+      <h4>Sistema de Eventos</h4>
+
+      <p>
+        Sistema web académico para visualizar eventos,
+        registrar ponentes y asistentes.
+      </p>
+
+      <h6>Funciones / Características</h6>
+      <ul>
+        <li>Registro de ponentes</li>
+        <li>Registro de asistentes</li>
+        <li>Validaciones de formularios</li>
+        <li>Visualización de listas</li>
+      </ul>
+
+      <p><strong>Tecnologías:</strong> HTML, CSS, JavaScript</p>
+      <p><strong>Plataformas:</strong> Navegadores web</p>
+    </div>
+  </div>
+</div>
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
